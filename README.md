@@ -1,7 +1,7 @@
 # Ayush Jaipuriyar
 
-Full stack engineer in Glasgow, UK. I build production systems on Cloudflare Workers, D1 and Queues,
-and the mobile and API layers around them. Currently a Full Stack Software Developer at Seabuddy.
+Full stack engineer in Bangalore, India. I build multi-tenant, AI-powered products: Express and PostgreSQL services, React Native
+clients, and Cloudflare Workers at the edge. Currently a Full Stack Software Developer at Seabuddy.
 
 - Website: https://ayushjaipuriyar.com
 - LinkedIn: https://linkedin.com/in/ayushjaipuriyar
@@ -21,10 +21,13 @@ Site: https://convodeck.ayushjaipuriyar.com
 
 ### Seabuddy — maritime crew wellbeing and ship management
 
-A crew wellbeing and ship-management platform serving 3,000 seafarers across 33 shipping companies.
-I rebuilt the notification pipeline after write amplification on a 9.4M-row, 9.5GB table pushed the
-database to its limits, rebuilt the chat experience, added feed ranking, and built the AI layer on
-top. The mobile client is Expo/React Native.
+A multi-tenant, AI-powered crew wellbeing and ship-management platform serving 3,000 seafarers across
+33 shipping companies. I rebuilt the notification pipeline after write amplification on a 9.4M-row,
+9.5GB table pushed the database to its limits, rebuilt chat for ship-scoped communities, added feed
+ranking, and built the AI layer on top — including DocuChat, a RAG assistant on Cloudflare AutoRAG,
+Workers and Hono. Tenant isolation runs across PostgreSQL, R2 and KV; PDF processing runs on Queues.
+
+The mobile client is Expo/React Native.
 
 ### Open source
 
